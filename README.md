@@ -21,6 +21,7 @@
 <p align="center"><a href="https://f0rger123.github.io/claude-video-editing-god-mode/"><b>See the landing page and real example edits</b></a></p>
 
 <p align="center">
+  <a href="#before--after">Before / after</a> ·
   <a href="#01--what-it-does">What it does</a> ·
   <a href="#02--screenshots">Screenshots</a> ·
   <a href="#03--how-an-edit-happens">How an edit happens</a> ·
@@ -34,6 +35,45 @@
 > [!TIP]
 > **🤖 Pasted this link into Claude or ChatGPT?** AI assistants: read [`docs/AI_GUIDE.md`](https://raw.githubusercontent.com/F0rger123/claude-video-editing-god-mode/main/docs/AI_GUIDE.md) first. It explains what this is in plain words, which questions to ask, and how to set it up step by step. Plain-text index: [`llms.txt`](https://raw.githubusercontent.com/F0rger123/claude-video-editing-god-mode/main/llms.txt).
 
+
+<p align="center"><img src=".github/assets/divider.svg" width="100%" alt=""></p>
+
+## Before / after
+
+<p align="center">
+  <img src="assets/before-after.gif" alt="Side by side: the raw clip on the left, the finished reel on the right with a big title, captions and motion graphics" width="72%">
+</p>
+
+<p align="center"><sub>A real client job: a holiday-light installer's walk-and-talk, filmed sideways. Dropped in the inbox folder, it came back as a finished vertical reel.</sub></p>
+
+<p align="center">
+  <img src="assets/before-after-frames.jpg" alt="Four raw frames above four finished frames: a York County title card, a BEST LIT caption, a 3-year warranty badge and a call-to-action card" width="100%">
+</p>
+
+<table>
+<tr>
+<th align="left" width="50%">📼 What the camera recorded</th>
+<th align="left" width="50%">✨ What Claude handed back</th>
+</tr>
+<tr>
+<td valign="top">
+
+- 34 seconds, filmed sideways
+- One plain take of someone talking
+- No captions, no titles, no ending
+
+</td>
+<td valign="top">
+
+- 30 seconds, vertical 1080x1920, upright
+- Trimmed to the tightest take, dead air gone
+- Hook title in the first second, word-by-word captions
+- Motion graphics for the key points (warranty badge, quote form)
+- A clean call-to-action card at the end
+
+</td>
+</tr>
+</table>
 
 <p align="center"><img src=".github/assets/divider.svg" width="100%" alt=""></p>
 
@@ -64,9 +104,6 @@ Then open the folder in Claude Code and say: *"Edit raw/my-clip.mp4 into a 30-se
 
 ## 02 · Screenshots
 
-<p align="center">
-  <img src="assets/site-hero.png" alt="Landing page: Raw footage in, finished video out, with a reel playing in a phone frame" width="100%">
-</p>
 <p align="center">
   <img src="assets/site-timeline.png" alt="Landing page timeline: pauses and a retake are cut, captions and motion graphics added" width="68%">
   &nbsp;
