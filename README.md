@@ -1,36 +1,24 @@
 <p align="center">
-  <img src=".github/assets/banner.svg" alt="Video God Mode: Raw footage in. Finished, captioned video out." width="100%">
+  <img src=".github/assets/hero.webp" alt="A real client clip plays raw while the timeline marks 9 pauses in red. The pauses are cut, captions and motion graphics drop onto the timeline, and the finished vertical reel plays: 34 seconds of raw footage became a 30 second reel." width="100%">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-public-8b5cf6?style=for-the-badge" alt="Public">
-  <img src="https://img.shields.io/badge/license-MIT-8b5cf6?style=for-the-badge" alt="License">
-  <img src="https://img.shields.io/github/last-commit/F0rger123/claude-video-editing-god-mode?style=for-the-badge&color=8b5cf6" alt="Last commit">
-  <img src="https://img.shields.io/github/repo-size/F0rger123/claude-video-editing-god-mode?style=for-the-badge&color=8b5cf6" alt="Repo size">
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude-0d1117?style=flat-square&logo=claude&logoColor=white" alt="Claude">
-  <img src="https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/HTML5-0d1117?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Playwright-0d1117?style=flat-square&logo=playwright&logoColor=white" alt="Playwright">
+  <a href="https://github.com/F0rger123/claude-video-editing-god-mode/stargazers"><img src="https://img.shields.io/github/stars/F0rger123/claude-video-editing-god-mode?style=flat-square&labelColor=100f0d&color=ffb22e&logo=github&logoColor=f2e8d5" alt="GitHub stars"></a>
+  <img src="https://img.shields.io/badge/skills-34-ffb22e?style=flat-square&labelColor=100f0d" alt="34 skills">
+  <img src="https://img.shields.io/badge/cost-%240%20·%20runs%20locally-f2e8d5?style=flat-square&labelColor=100f0d" alt="Free, runs locally">
+  <img src="https://img.shields.io/badge/works%20with-Claude%20Code%20·%20Codex-f2e8d5?style=flat-square&labelColor=100f0d" alt="Works with Claude Code and Codex">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-ff4a3d?style=flat-square&labelColor=100f0d" alt="MIT license"></a>
 </p>
 
-<h3 align="center">Hand Claude raw footage. Get back a finished, captioned, motion-graphics video. 34 free skills, all on your own computer.</h3>
-
-<p align="center"><a href="https://f0rger123.github.io/claude-video-editing-god-mode/"><b>See the landing page and real example edits</b></a></p>
+<h3 align="center">Drop a raw clip in a folder. Claude Code hands back a finished, captioned reel.<br>No subscription, no uploads, no watermark.</h3>
 
 <p align="center">
-  <a href="#before--after">Before / after</a> ·
-  <a href="#01--what-it-does">What it does</a> ·
-  <a href="#02--screenshots">Screenshots</a> ·
-  <a href="#03--how-an-edit-happens">How an edit happens</a> ·
-  <a href="#04--which-skill-runs">Which skill runs</a> ·
-  <a href="#05--part-of-claude-business-god-mode">Part of Claude Business God Mode</a> ·
-  <a href="#06--what-its-written-in">What it's written in</a> ·
-  <a href="#field-manual">Field manual</a> ·
-  <a href="#license">License</a>
+  <a href="https://f0rger123.github.io/claude-video-editing-god-mode/"><b>▶ Watch real client edits</b></a> ·
+  <a href="#-60-second-install"><b>60-second install</b></a> ·
+  <a href="#-the-skills">All 34 skills</a>
 </p>
+
+<p align="center"><sub>⭐ If it saves you an edit, a star helps other creators find it.</sub></p>
 
 > [!TIP]
 > **🤖 Pasted this link into Claude or ChatGPT?** AI assistants: read [`docs/AI_GUIDE.md`](https://raw.githubusercontent.com/F0rger123/claude-video-editing-god-mode/main/docs/AI_GUIDE.md) first. It explains what this is in plain words, which questions to ask, and how to set it up step by step. Plain-text index: [`llms.txt`](https://raw.githubusercontent.com/F0rger123/claude-video-editing-god-mode/main/llms.txt).
@@ -77,6 +65,30 @@
 
 <p align="center"><img src=".github/assets/divider.svg" width="100%" alt=""></p>
 
+## ⚡ 60-second install
+
+```bash
+git clone https://github.com/F0rger123/claude-video-editing-god-mode.git
+cd claude-video-editing-god-mode
+npm install
+npm run setup        # checks Node 22+, FFmpeg, Chrome and the renderer
+npm run demo         # renders a starter video, no footage or API key needed
+```
+
+Then open the folder in Claude Code and say: *"Edit raw/my-clip.mp4 into a 30-second Instagram reel with captions."*
+
+Prefer just the skills? `/plugin marketplace add F0rger123/claude-video-editing-god-mode` then `/plugin install video-editing-god-mode@claude-video-editing-god-mode`.
+
+## 💸 Why people switch to it
+
+| | Online editors and clip tools | Video God Mode |
+|---|---|---|
+| Price | Monthly subscription | Free, MIT |
+| Your footage | Uploaded to their servers | Never leaves your computer |
+| Watermark or export caps | Often, on free plans | None |
+| Style | Their templates | Your brand profile, learned from your ratings |
+| Who edits | You, clip by clip | Claude, start to finish, and it checks every frame |
+
 ## 01 · What it does
 
 **Claude Video Editing God Mode** turns Claude Code into a video editor. Hand it raw footage and it cuts the dead air and fumbled lines, adds captions and motion graphics, checks every frame and renders a finished reel, Short or long-form video, all on your own computer.
@@ -90,18 +102,6 @@
 | **Trend copying** | Measure a reel you like (cuts, pacing, captions, zooms) and apply the same style to your footage |
 | **Your taste, locked in** | A brand profile holds your caption look, reference reels and ratings, so every edit matches |
 
-**Quick start**
-
-```bash
-git clone https://github.com/F0rger123/claude-video-editing-god-mode.git
-cd claude-video-editing-god-mode
-npm install
-npm run setup        # checks Node 22+, FFmpeg, Chrome and the renderer
-npm run demo         # renders a starter video, no footage or API key needed
-```
-
-Then open the folder in Claude Code and say: *"Edit raw/my-clip.mp4 into a 30-second Instagram reel with captions."*
-
 ## 02 · Screenshots
 
 <p align="center">
@@ -114,7 +114,7 @@ Then open the folder in Claude Code and say: *"Edit raw/my-clip.mp4 into a 30-se
 ## 03 · How an edit happens
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#121212','primaryTextColor':'#f4f4f2','primaryBorderColor':'#8b5cf6','lineColor':'#d946ef','secondaryColor':'#1c1c1c','tertiaryColor':'#080808','clusterBkg':'transparent','clusterBorder':'#8b5cf6','noteBkgColor':'#1c1c1c','noteTextColor':'#f4f4f2','actorBkg':'#121212','actorTextColor':'#f4f4f2','actorBorder':'#8b5cf6','signalColor':'#d946ef','signalTextColor':'#d946ef','labelBoxBkgColor':'#121212','fontFamily':'inherit'}}}%%
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1a1815','primaryTextColor':'#f2e8d5','primaryBorderColor':'#ffb22e','lineColor':'#ff4a3d','secondaryColor':'#24211d','tertiaryColor':'#100f0d','clusterBkg':'transparent','clusterBorder':'#ffb22e','noteBkgColor':'#24211d','noteTextColor':'#f2e8d5','actorBkg':'#1a1815','actorTextColor':'#f2e8d5','actorBorder':'#ffb22e','signalColor':'#ff4a3d','signalTextColor':'#ff4a3d','labelBoxBkgColor':'#1a1815','fontFamily':'inherit'}}}%%
 flowchart LR
     A["You drop in<br/>raw footage"] --> B["Speech is turned<br/>into text"]
     B --> C["Silences and<br/>fumbles are cut"]
@@ -129,7 +129,7 @@ flowchart LR
 ## 04 · Which skill runs
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#121212','primaryTextColor':'#f4f4f2','primaryBorderColor':'#8b5cf6','lineColor':'#d946ef','secondaryColor':'#1c1c1c','tertiaryColor':'#080808','clusterBkg':'transparent','clusterBorder':'#8b5cf6','noteBkgColor':'#1c1c1c','noteTextColor':'#f4f4f2','actorBkg':'#121212','actorTextColor':'#f4f4f2','actorBorder':'#8b5cf6','signalColor':'#d946ef','signalTextColor':'#d946ef','labelBoxBkgColor':'#121212','fontFamily':'inherit'}}}%%
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1a1815','primaryTextColor':'#f2e8d5','primaryBorderColor':'#ffb22e','lineColor':'#ff4a3d','secondaryColor':'#24211d','tertiaryColor':'#100f0d','clusterBkg':'transparent','clusterBorder':'#ffb22e','noteBkgColor':'#24211d','noteTextColor':'#f2e8d5','actorBkg':'#1a1815','actorTextColor':'#f2e8d5','actorBorder':'#ffb22e','signalColor':'#ff4a3d','signalTextColor':'#ff4a3d','labelBoxBkgColor':'#1a1815','fontFamily':'inherit'}}}%%
 flowchart LR
     A["You say what<br/>you want"] --> B{"What kind<br/>of video?"}
     B -->|talking head| C["Short reel or<br/>long-form edit"]
@@ -157,7 +157,7 @@ flowchart LR
 ## 06 · What it's written in
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'pie1':'#8b5cf6','pie2':'#f97316','pie3':'#64748b','pie4':'#94a3b8','pie5':'#475569','pie6':'#cbd5e1','pie7':'#334155','pieStrokeColor':'#0d1117','pieOuterStrokeColor':'#0d1117','pieTitleTextColor':'#8b949e','pieLegendTextColor':'#8b949e','pieSectionTextColor':'#0d1117'}}}%%
+%%{init: {'theme':'base','themeVariables':{'pie1':'#ffb22e','pie2':'#ff4a3d','pie3':'#f2e8d5','pie4':'#9c9282','pie5':'#5a5244','pie6':'#cbd5e1','pie7':'#334155','pieStrokeColor':'#0d1117','pieOuterStrokeColor':'#0d1117','pieTitleTextColor':'#8b949e','pieLegendTextColor':'#8b949e','pieSectionTextColor':'#0d1117'}}}%%
 pie title Share of the code, by language
     "Python" : 43.0
     "HTML" : 38.0
@@ -168,29 +168,6 @@ pie title Share of the code, by language
 <p align="center"><img src=".github/assets/divider.svg" width="100%" alt=""></p>
 
 ## Field manual
-
-## ⚡ Quick start
-
-```bash
-git clone https://github.com/F0rger123/claude-video-editing-god-mode.git
-cd claude-video-editing-god-mode
-npm install
-npm run setup        # checks Node 22+, FFmpeg, Chrome and the HyperFrames toolchain
-npm run demo         # renders a synthetic starter video, no footage or API key needed
-```
-
-Then open the folder in Claude Code and say:
-
-```text
-Edit raw/my-clip.mp4 into a 30-second Instagram reel. Hook in the first second, captions, motion-graphics B-roll for every point.
-```
-
-**Install as a Claude Code plugin instead** (skills only, no workspace):
-
-```text
-/plugin marketplace add F0rger123/claude-video-editing-god-mode
-/plugin install video-editing-god-mode@claude-video-editing-god-mode
-```
 
 ## 🎬 What you get
 
